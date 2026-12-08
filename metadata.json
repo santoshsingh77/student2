@@ -1,0 +1,6 @@
+{
+  "name": "Hostel Canteen Attendance Portal",
+  "description": "Single-page hostel canteen attendance management system for Breakfast, Lunch, and Dinner with live occupancy, 10-minute session countdowns, admin controls, and automated IST PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
